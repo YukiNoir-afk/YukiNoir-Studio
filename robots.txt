@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yukinoir-afk.github.io/YukiNoir-Studio/sitemap.xml

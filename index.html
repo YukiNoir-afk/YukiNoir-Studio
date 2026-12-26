@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="egjrwVPsmw2VXzPGAaJxh-MI56rjlOu2xKuJ0UPCDsA" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="YukiNoir Studio" />
+  <meta name="copyright" content="Copyright © 2026 YukiNoir Studio. All Rights Reserved." />
+  <meta name="keywords" content="YukiNoir, Yuki Noir, YukiNoir Studio, YukiNoirStudio, Echo Architect, Chess 2.0, game online trình duyệt, indie game studio Vietnam, web multiplayer game" />
+  <meta name="description" content="YukiNoir Studio (Yuki Noir) — Independent Web Game Studio tạo ra những tựa game Online Multiplayer độc bản chơi ngay trên trình duyệt như Echo Architect và Chess 2.0." />
+  <link rel="canonical" href="https://yukinoir-afk.github.io/YukiNoir-Studio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="YukiNoir Studio" />
+  <meta property="og:title" content="YukiNoir Studio — Independent Web Game Studio" />
+  <meta property="og:description" content="Kho game Online Multiplayer độc bản của YukiNoir Studio: Echo Architect (1v1 Sóng Âm & Hầm Ngục) và Chess 2.0 (Souls-like Dodge). Chơi ngay trên trình duyệt!" />
+  <meta property="og:url" content="https://yukinoir-afk.github.io/YukiNoir-Studio/" />
+  <meta property="og:image" content="https://yukinoir-afk.github.io/YukiNoir-Studio/assets/og-logo.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="YukiNoir Studio Official Logo" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="YukiNoir Studio — Independent Web Game Studio" />
+  <meta name="twitter:description" content="Chơi ngay Echo Architect và Chess 2.0 Online miễn phí trên trình duyệt tại YukiNoir Studio." />
+  <meta name="twitter:image" content="https://yukinoir-afk.github.io/YukiNoir-Studio/assets/og-logo.jpg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <title>YukiNoir Studio — Independent Web Game Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "YukiNoir Studio",
+        "alternateName": ["YukiNoir", "Yuki Noir", "YukiNoirStudio"],
+        "url": "https://yukinoir-afk.github.io/YukiNoir-Studio/",
+        "logo": "https://yukinoir-afk.github.io/YukiNoir-Studio/assets/og-logo.jpg",
+        "image": "https://yukinoir-afk.github.io/YukiNoir-Studio/assets/og-logo.jpg",
+        "sameAs": [
+          "https://github.com/YukiNoir-afk/YukiNoir-Studio",
+          "https://yukinoir-studio.yukinoir.workers.dev/"
+        ],
+        "description": "Independent Web Game Studio creating original real-time browser multiplayer games including Echo Architect and Chess 2.0."
+      },
+      {
+        "@type": "WebSite",
+        "name": "YukiNoir Studio",
+        "alternateName": ["YukiNoir", "Yuki Noir"],
+        "url": "https://yukinoir-afk.github.io/YukiNoir-Studio/"
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Echo Architect",
+        "url": "https://echo-architect.yukinoir.workers.dev/",
+        "author": { "@type": "Organization", "name": "YukiNoir Studio" },
+        "genre": ["Asymmetric Multiplayer", "Stealth", "Real-Time Strategy"],
+        "gamePlatform": "Web Browser",
+        "playMode": ["SinglePlayer", "MultiPlayer"]
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Chess 2.0 — Dodge Edition",
+        "url": "https://chess-2-dodge.yukinoir.workers.dev/",
+        "author": { "@type": "Organization", "name": "YukiNoir Studio" },
+        "genre": ["Board Game", "Strategy", "Action"],
+        "gamePlatform": "Web Browser",
+        "playMode": ["SinglePlayer", "MultiPlayer"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Interactive Ambient Sonar Canvas -->
+  <canvas id="bgCanvas" class="bg-canvas"></canvas>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="studio-logo" aria-label="YukiNoir Studio">
+        <img src="assets/logo-signature.png" alt="YukiNoir Studio" class="studio-logo-img" />
+      </a>
+
+      <nav class="nav-links">
+        <a href="#games">Sản Phẩm</a>
+        <a href="#about">Triết Lý</a>
+        <a href="#roadmap">Lộ Trình</a>
+      </nav>
+
+      <a href="#games" class="nav-cta">🎮 Chơi Ngay</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-badge">
+        <span class="live-dot"></span>
+        INDEPENDENT WEB GAME STUDIO • VIETNAM
+      </div>
+      <h1>
+        Ý Tưởng Game Độc Bản.<br />
+        <span class="gradient-text">Chơi Online Ngay Trong 5 Giây.</span>
+      </h1>
+      <p class="hero-desc">
+        <strong>YukiNoir Studio</strong> thiết kế và phát triển những tựa game đối kháng trực tuyến khác biệt — không cần tải xuống, không cần cài đặt. Chỉ cần tạo phòng, gửi 1 đường link và bước vào trận đấu thời gian thực cùng bạn bè.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://echo-architect.yukinoir.workers.dev" target="_blank" rel="noopener" class="btn btn-cyan">
+          ◎ Chơi Echo Architect v3.0
+        </a>
+        <a href="https://chess-2-dodge.yukinoir.workers.dev" target="_blank" rel="noopener" class="btn btn-gold">
+          ♔ Chơi Chess 2.0 Online
+        </a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric">
+          <strong>02</strong>
+          <span>Tựa Game Online Live</span>
+        </div>
+        <div class="metric">
+          <strong>60 FPS</strong>
+          <span>Web Engine Thuần Mượt</span>
+        </div>
+        <div class="metric">
+          <strong>&lt; 5s</strong>
+          <span>Tạo Phòng &amp; Mời Bạn</span>
+        </div>
+        <div class="metric">
+          <strong>100%</strong>
+          <span>Original IP • YukiNoir</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Games Section -->
+    <section id="games" class="section">
+      <div class="section-head">
+        <span class="section-eyebrow">OFFICIAL RELEASES</span>
+        <h2>Sản Phẩm Của <span class="accent">YukiNoir Studio</span></h2>
+        <p class="section-sub">Tất cả đều hỗ trợ chơi thử 1 mình với AI và tạo phòng Online 1v1 qua WebSocket tốc độ cao.</p>
+      </div>
+
+      <div class="games-grid">
+        <!-- GAME 1: ECHO ARCHITECT -->
+        <article class="game-card card-echo">
+          <div class="card-visual visual-echo">
+            <div class="visual-grid"></div>
+            <div class="radar-cone"></div>
+            <div class="sonar-ring r1"></div>
+            <div class="sonar-ring r2"></div>
+            <div class="core-diamond d1"></div>
+            <div class="core-diamond d2"></div>
+            <div class="runner-dot"></div>
+            <span class="card-badge badge-new">FLAGSHIP • v3.0</span>
+            <span class="card-status"><i class="live-dot"></i> ONLINE READY</span>
+          </div>
+
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>ECHO ARCHITECT</h3>
+              <span class="genre-tag">1v1 Bất Đối Xứng • Sóng Âm &amp; Hầm Ngục</span>
+            </div>
+            <p class="card-desc">
+              Cuộc đi săn nghẹt thở trong bóng tối giữa <strong>Kẻ Đột Nhập</strong> (lẻn gom 4 Lõi, ném Mồi Giả đánh lừa radar) và <strong>Chúa Hầm Ngục</strong> (săn theo vòng sóng âm, dựng tường hologram, đặt cảm biến &amp; oanh kích Pháo Xung Kích).
+            </p>
+
+            <ul class="feature-list">
+              <li><strong>3 Bản đồ với 3 cơ chế độc quyền:</strong> Sector-09 (Cổng Dịch Chuyển A↔B), The Vault (Sàn Nước &amp; Cửa Xoay), Crossfire (Tăng Tốc &amp; Tia Laser Quét).</li>
+              <li><strong>4 Class chuyên biệt:</strong> Phantom, Striker, Warden và Overlord.</li>
+              <li><strong>Phòng đấu Online:</strong> Tự lưu tỉ số chuỗi thắng, tự đổi vai, 5 Emote bộ đàm &amp; âm thanh stereo trái/phải.</li>
+            </ul>
+
+            <div class="card-actions">
+              <a href="https://echo-architect.yukinoir.workers.dev" target="_blank" rel="noopener" class="btn btn-cyan full">
+                ▶ Chơi Echo Architect Ngay
+              </a>
+              <button class="btn btn-ghost copy-btn" data-url="https://echo-architect.yukinoir.workers.dev">
+                📋 Copy Link
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- GAME 2: CHESS 2.0 -->
+        <article class="game-card card-chess">
+          <div class="card-visual visual-chess">
+            <div class="mini-board"></div>
+            <div class="chess-arrow"></div>
+            <div class="chess-piece p-queen">♕</div>
+            <div class="chess-piece p-bishop">♝</div>
+            <div class="dodge-callout">PERFECT DODGE!</div>
+            <span class="card-badge badge-gold">SOULS-LIKE • v2.0</span>
+            <span class="card-status"><i class="live-dot"></i> ONLINE READY</span>
+          </div>
+
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>CHESS 2.0 — DODGE EDITION</h3>
+              <span class="genre-tag tag-gold">Cờ Vua Chiến Thuật • Phản Xạ</span>
+            </div>
+            <p class="card-desc">
+              Bản nâng cấp hiện đại cho tựa game 14 thế kỷ: <strong>Chỉ có Né (Dodge) — không có Parry</strong>. Khi sắp bị bắt cờ, bạn phải vừa canh chuẩn nhịp <code>SPACE</code> kiểu Souls-like, vừa chọn đúng ô trống hợp lệ theo luật cờ vua của quân đó!
+            </p>
+
+            <ul class="feature-list">
+              <li><strong>Lợi thế 2 nước liên tiếp (Double Move):</strong> Quân vừa né đòn thành công trong lượt địch có thể đi tiếp ngay ở lượt bạn.</li>
+              <li><strong>3 mức nhịp phản xạ:</strong> Tập chơi, Souls-like chuẩn và ADOFAI siêu gắt + chế độ thử ngay pha mẫu <code>Qxg4</code>.</li>
+              <li><strong>Online 2 máy:</strong> Tự động lật bàn cờ cho bên Đen, đồng bộ pha né không giật lag + nhạc Boss Dark Souls tổng hợp.</li>
+            </ul>
+
+            <div class="card-actions">
+              <a href="https://chess-2-dodge.yukinoir.workers.dev" target="_blank" rel="noopener" class="btn btn-gold full">
+                ▶ Chơi Chess 2.0 Ngay
+              </a>
+              <button class="btn btn-ghost copy-btn" data-url="https://chess-2-dodge.yukinoir.workers.dev">
+                📋 Copy Link
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Studio Philosophy Section -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <span class="section-eyebrow">STUDIO MANIFESTO</span>
+        <h2>Vì Sao Game Của <span class="accent">YukiNoir</span> Khác Biệt?</h2>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">✦</div>
+          <h3>1 Cơ Chế Đắt Giá</h3>
+          <p>Không chạy theo bản sao đại trà. Mỗi dự án xoay quanh một ý tưởng đột phá khiến người chơi nhớ ngay từ ván đầu tiên.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">⚡</div>
+          <h3>Online Siêu Tốc Trên Edge</h3>
+          <p>Hạ tầng WebSocket phòng đấu phân tán toàn cầu — mở link trên máy tính là vào trận ngay không cần tải nặng hay đăng ký rườm rà.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🛡️</div>
+          <h3>Sản Phẩm Chính Chủ</h3>
+          <p>Mã nguồn, hệ thống âm thanh tổng hợp và bản quyền sở hữu trí tuệ thuộc hoàn toàn về YukiNoir Studio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="section">
+      <div class="section-head">
+        <span class="section-eyebrow">COMING SOON</span>
+        <h2>Lộ Trình Phát Triển</h2>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="roadmap-item">
+          <span class="rm-tag">PROJECT #03</span>
+          <h4>Tựa Game Online Tiếp Theo</h4>
+          <p>Đang trong giai đoạn thiết kế cơ chế bất đối xứng / đấu trí mới dành riêng cho nhóm bạn 2–4 người.</p>
+        </div>
+        <div class="roadmap-item">
+          <span class="rm-tag">PLATFORM</span>
+          <h4>Bảng Xếp Hạng &amp; Hồ Sơ YukiNoir</h4>
+          <p>Lưu thành tích chuỗi thắng, huy hiệu Class và lịch sử đối đầu giữa các người chơi trên toàn hệ sinh thái.</p>
+        </div>
+        <div class="roadmap-item">
+          <span class="rm-tag">COMMUNITY</span>
+          <h4>Giải Đấu Mini &amp; Bản Đồ Mới</h4>
+          <p>Cập nhật thêm cơ chế bản đồ cho Echo Architect và các chế độ sự kiện giới hạn thời gian.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Official Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-signature.png" alt="YukiNoir Studio" class="studio-logo-img footer-logo-img" />
+        <div>
+          <p>Independent Web Game Studio • Official Showcase Portal</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://echo-architect.yukinoir.workers.dev" target="_blank" rel="noopener">Echo Architect</a>
+        <a href="https://chess-2-dodge.yukinoir.workers.dev" target="_blank" rel="noopener">Chess 2.0</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      Copyright © 2026 <strong>YukiNoir Studio</strong>. All Rights Reserved. Mọi hành vi sao chép mã nguồn, giao diện hoặc host lại trái phép đều bị nghiêm cấm.
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
